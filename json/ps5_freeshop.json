@@ -12,12 +12,12 @@
     },
     {
       "name": "Ps5Library",
-      "filename": "PS5Library_v0.2.92.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_freeshop/PS5Library/v0.2.92/PS5Library_v0.2.92.elf",
+      "filename": "PS5Library_v0.2.109.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_freeshop/PS5Library/v0.2.109/PS5Library_v0.2.109.elf",
       "description": "You need PS5Library.pkg.",
-      "version": "v0.2.92",
+      "version": "v0.2.109",
       "category": "PS5 Freeshop",
-      "checksum": "f2f25588354f0f04945913fa8c9dcd5095a4904f1da2207150fba787fa758176"
+      "checksum": "e6a77df6fca3e23e59bd9be65c2da9fb03e793a38902c66b4208ca29287a11a1"
     }
   ]
 }
