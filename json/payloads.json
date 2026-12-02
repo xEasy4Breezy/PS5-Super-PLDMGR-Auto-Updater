@@ -458,7 +458,7 @@
       "description": "Drakmor's variant of the FTP server. Port: 21",
       "version": "1.16-ng-stable",
       "category": "PS5 Server",
-      "checksum": "fba508465a8c892882e88e2834ac2b6c445583b81629257764725528f3f5fd6a"
+      "checksum": "6f13d230916f5278d0a348f767531e1a7ad9a81b410bbb27160d294615bf4b14"
     },
     {
       "name": "PS5 Ezremote Server",
@@ -471,12 +471,12 @@
     },
     {
       "name": "Ps5Upload",
-      "filename": "ps5upload_v13.0.16.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/ps5upload/v13.0.16/ps5upload_v13.0.16.elf",
+      "filename": "ps5upload_v13.0.19.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/ps5upload/v13.0.19/ps5upload_v13.0.19.elf",
       "description": "PS5 Upload server / tool. Port: 9025",
-      "version": "v13.0.16",
+      "version": "v13.0.19",
       "category": "PS5 Server",
-      "checksum": "c3c02d7333969781eacd3415d4e404ed37048c32818f54fd4dbef690f752bd60"
+      "checksum": "8d36bc44c8c3b2306f7fea18c3ff2ef8579d1dfe2ed907cf134cac63b27ca7e4"
     },
     {
       "name": "Airpsx",
@@ -710,7 +710,7 @@
       "description": "Un serveur DNS ultra-léger et rapide idéal pour rediriger les requêtes de la console vers votre hôte local d'exploits.",
       "version": "0.4",
       "category": "PS5 Dns",
-      "checksum": "aa7e9d94e32ef866e40844146330028329f8a8a529244e2ecc319ff9d8b0f5f9"
+      "checksum": "3843adb55e6a29fc20eb36f3d89d47341d8f0daf0f5f3a28202307036ede7180"
     },
     {
       "name": "Chukei Dns",
@@ -749,15 +749,6 @@
       "checksum": "f1ae270dd4dfafba1a8f186f8437d0c0821fa4eaf9a91ddd25846a9da498102d"
     },
     {
-      "name": "Elf Arsenal",
-      "filename": "ELF_Arsenal_v1.6.23.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/ELF_Arsenal/v1.6.23/ELF_Arsenal_v1.6.23.elf",
-      "description": "Boîte à outils regroupant une collection complète de payloads utilitaires pour les consoles jailbreakées.",
-      "version": "v1.6.23",
-      "category": "PS5 HEN Loader",
-      "checksum": "20cdb0979ce627aff8e684a4506e18390a72492d5e3aa15ecef0bfe1bca08bb5"
-    },
-    {
       "name": "Kura",
       "filename": "Kura_v1.0.0.elf",
       "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/Kura/v1.0.0/Kura_v1.0.0.elf",
@@ -777,12 +768,12 @@
     },
     {
       "name": "Onionhen",
-      "filename": "onionHEN_vnightly.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/onionHEN/nightly/onionHEN_vnightly.elf",
+      "filename": "onionHEN_vnightly-2026-12-02.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/onionHEN/nightly-2026-12-02/onionHEN_vnightly-2026-12-02.elf",
       "description": "An all-in-one HEN and Toolbox for PlayStation 5.",
-      "version": "nightly",
+      "version": "nightly-2026-12-02",
       "category": "PS5 HEN Loader",
-      "checksum": "8188e52591865fee9601c3472c55d3ab96fe49d65e75c962a440e2b379da00f1"
+      "checksum": "d4699c4da309e7dd7060156c5844b1543bd2a5b475faae2a83700ce1ff496155"
     },
     {
       "name": "Etahen 2.6B",
