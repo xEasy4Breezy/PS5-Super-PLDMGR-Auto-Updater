@@ -471,12 +471,12 @@
     },
     {
       "name": "Ps5Upload",
-      "filename": "ps5upload_v13.0.19.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/ps5upload/v13.0.19/ps5upload_v13.0.19.elf",
+      "filename": "ps5upload_v13.0.22.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/ps5upload/v13.0.22/ps5upload_v13.0.22.elf",
       "description": "PS5 Upload server / tool. Port: 9025",
-      "version": "v13.0.19",
+      "version": "v13.0.22",
       "category": "PS5 Server",
-      "checksum": "8d36bc44c8c3b2306f7fea18c3ff2ef8579d1dfe2ed907cf134cac63b27ca7e4"
+      "checksum": "834b5c2d94eca9d38857a42d5d869de43b77f940e3672df3e2846af3f9642e99"
     },
     {
       "name": "Airpsx",
@@ -747,6 +747,15 @@
       "version": "v0.6.5",
       "category": "PS5 HEN Loader",
       "checksum": "f1ae270dd4dfafba1a8f186f8437d0c0821fa4eaf9a91ddd25846a9da498102d"
+    },
+    {
+      "name": "Elf Arsenal",
+      "filename": "ELF_Arsenal_v1.6.23.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/ELF_Arsenal/v1.6.23/ELF_Arsenal_v1.6.23.elf",
+      "description": "Boîte à outils regroupant une collection complète de payloads utilitaires pour les consoles jailbreakées.",
+      "version": "v1.6.23",
+      "category": "PS5 HEN Loader",
+      "checksum": "20cdb0979ce627aff8e684a4506e18390a72492d5e3aa15ecef0bfe1bca08bb5"
     },
     {
       "name": "Kura",

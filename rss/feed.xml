@@ -265,9 +265,9 @@
       <description>Easy remote server component. Port: 8080 - Checksum: 0563ed163a921dd9d2fe8bb5e12ab60c28f9175cc1cb2f718a389213cecca807</description>
     </item>
     <item>
-      <title>Ps5Upload (v13.0.19)</title>
-      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/ps5upload/v13.0.19/ps5upload_v13.0.19.elf</link>
-      <description>PS5 Upload server / tool. Port: 9025 - Checksum: 8d36bc44c8c3b2306f7fea18c3ff2ef8579d1dfe2ed907cf134cac63b27ca7e4</description>
+      <title>Ps5Upload (v13.0.22)</title>
+      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/ps5upload/v13.0.22/ps5upload_v13.0.22.elf</link>
+      <description>PS5 Upload server / tool. Port: 9025 - Checksum: 834b5c2d94eca9d38857a42d5d869de43b77f940e3672df3e2846af3f9642e99</description>
     </item>
     <item>
       <title>Airpsx (0.19)</title>
@@ -418,6 +418,11 @@
       <title>Pldmgr (v0.6.5)</title>
       <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/PS5_Payload_Manager/v0.6.5/pldmgr_v0.6.5.elf</link>
       <description>Interface d'administration et de gestion réseau pour envoyer, activer et ordonner vos fichiers ELF/BIN sur la console. - Checksum: f1ae270dd4dfafba1a8f186f8437d0c0821fa4eaf9a91ddd25846a9da498102d</description>
+    </item>
+    <item>
+      <title>Elf Arsenal (v1.6.23)</title>
+      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/ELF_Arsenal/v1.6.23/ELF_Arsenal_v1.6.23.elf</link>
+      <description>Boîte à outils regroupant une collection complète de payloads utilitaires pour les consoles jailbreakées. - Checksum: 20cdb0979ce627aff8e684a4506e18390a72492d5e3aa15ecef0bfe1bca08bb5</description>
     </item>
     <item>
       <title>Kura (v1.0.0)</title>
