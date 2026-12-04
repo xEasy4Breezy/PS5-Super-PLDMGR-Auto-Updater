@@ -57,12 +57,12 @@
     },
     {
       "name": "Onionhen",
-      "filename": "onionHEN_vnightly-2026-12-02.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/onionHEN/nightly-2026-12-02/onionHEN_vnightly-2026-12-02.elf",
+      "filename": "onionHEN_vnightly-2026-12-04.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/onionHEN/nightly-2026-12-04/onionHEN_vnightly-2026-12-04.elf",
       "description": "An all-in-one HEN and Toolbox for PlayStation 5.",
-      "version": "nightly-2026-12-02",
+      "version": "nightly-2026-12-04",
       "category": "PS5 HEN Loader",
-      "checksum": "d4699c4da309e7dd7060156c5844b1543bd2a5b475faae2a83700ce1ff496155"
+      "checksum": "aee41bc2c47c18b0c22f26a7346998e06384db34bc6bb4ceb7bbd4b5e52c6108"
     },
     {
       "name": "Etahen 2.6B",
