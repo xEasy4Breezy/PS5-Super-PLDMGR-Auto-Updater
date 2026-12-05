@@ -21,12 +21,12 @@
     },
     {
       "name": "Pldmgr",
-      "filename": "pldmgr_v0.6.5.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/PS5_Payload_Manager/v0.6.5/pldmgr_v0.6.5.elf",
+      "filename": "pldmgr_v0.6.6.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/PS5_Payload_Manager/v0.6.6/pldmgr_v0.6.6.elf",
       "description": "Interface d'administration et de gestion réseau pour envoyer, activer et ordonner vos fichiers ELF/BIN sur la console.",
-      "version": "v0.6.5",
+      "version": "v0.6.6",
       "category": "PS5 HEN Loader",
-      "checksum": "f1ae270dd4dfafba1a8f186f8437d0c0821fa4eaf9a91ddd25846a9da498102d"
+      "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43"
     },
     {
       "name": "Elf Arsenal",
@@ -57,12 +57,12 @@
     },
     {
       "name": "Onionhen",
-      "filename": "onionHEN_vnightly-2026-12-04.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/onionHEN/nightly-2026-12-04/onionHEN_vnightly-2026-12-04.elf",
+      "filename": "onionHEN_vnightly-2026-12-05.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/onionHEN/nightly-2026-12-05/onionHEN_vnightly-2026-12-05.elf",
       "description": "An all-in-one HEN and Toolbox for PlayStation 5.",
-      "version": "nightly-2026-12-04",
+      "version": "nightly-2026-12-05",
       "category": "PS5 HEN Loader",
-      "checksum": "aee41bc2c47c18b0c22f26a7346998e06384db34bc6bb4ceb7bbd4b5e52c6108"
+      "checksum": "ed4e998637888eda6dd610bbd950611fb6614c8f01719c8fef6d694de3eb244b"
     },
     {
       "name": "Etahen 2.6B",
