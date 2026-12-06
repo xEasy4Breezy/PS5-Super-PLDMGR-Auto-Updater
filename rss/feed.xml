@@ -57,7 +57,7 @@
     <item>
       <title>PS5 Web File Manager (v1.15)</title>
       <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_file_explorer/ps5-web-file-manager/v1.15/ps5-web-file-manager_v1.15.elf</link>
-      <description>PS5 Web File Manager http://your-ps5-ip:8888. - Checksum: 6acc2972d358dfc92b5ac66cf8cb9ca8613c096bde56ce790077a6831fb17825</description>
+      <description>PS5 Web File Manager http://your-ps5-ip:8888. - Checksum: 61d75c566a6dfa9e61f1bcbc3992a5ea19d00e52f2477772d46612e85b44573d</description>
     </item>
     <item>
       <title>PS5 File Explorer (file-explorer-v0.2.1)</title>
@@ -265,9 +265,9 @@
       <description>Easy remote server component. Port: 8080 - Checksum: 0563ed163a921dd9d2fe8bb5e12ab60c28f9175cc1cb2f718a389213cecca807</description>
     </item>
     <item>
-      <title>Ps5Upload (v13.1.9)</title>
-      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/ps5upload/v13.1.9/ps5upload_v13.1.9.elf</link>
-      <description>PS5 Upload server / tool. Port: 9025 - Checksum: 59c6c5c17e4e6fb69ab3df15b9f821c286627ffd89a851e0bb15c7b3ac5e51fc</description>
+      <title>Ps5Upload (v13.1.10)</title>
+      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/ps5upload/v13.1.10/ps5upload_v13.1.10.elf</link>
+      <description>PS5 Upload server / tool. Port: 9025 - Checksum: 6bf0789e619a249e8fdc6af278491859c63810b75bdb391ea5fa8cb622e975ed</description>
     </item>
     <item>
       <title>Airpsx (0.19)</title>
@@ -435,9 +435,9 @@
       <description>PIZZA HEN is an experimental all-in-one PS5 homebrew environment. - Checksum: 8535d399612d61c50a528b2ae416f2fc3ccfb7480296df99c17302583fb3e345</description>
     </item>
     <item>
-      <title>Onionhen (nightly-2026-12-05)</title>
-      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/onionHEN/nightly-2026-12-05/onionHEN_vnightly-2026-12-05.elf</link>
-      <description>An all-in-one HEN and Toolbox for PlayStation 5. - Checksum: ed4e998637888eda6dd610bbd950611fb6614c8f01719c8fef6d694de3eb244b</description>
+      <title>Onionhen (nightly-2026-12-07)</title>
+      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/onionHEN/nightly-2026-12-07/onionHEN_vnightly-2026-12-07.elf</link>
+      <description>An all-in-one HEN and Toolbox for PlayStation 5. - Checksum: b0899f5979ee4dc3c59d84cd04c2bf5d71b7ef2f341963ad3451a41b850630d4</description>
     </item>
     <item>
       <title>Etahen 2.6B (Source-Fixe)</title>
