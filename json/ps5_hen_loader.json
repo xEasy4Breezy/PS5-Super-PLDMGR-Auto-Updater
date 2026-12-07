@@ -12,12 +12,12 @@
     },
     {
       "name": "PS5 Unified Autoloader",
-      "filename": "PS5_Unified_Autoloader_v0.1.7-abc3b82.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/PS5_Unified_Autoloader/v0.1.7-abc3b82/PS5_Unified_Autoloader_v0.1.7-abc3b82.elf",
+      "filename": "PS5_Unified_Autoloader_v0.1.8-eb06156.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/PS5_Unified_Autoloader/v0.1.8-eb06156/PS5_Unified_Autoloader_v0.1.8-eb06156.elf",
       "description": "Chargeur universel de payloads permettant de lancer automatiquement vos outils favoris au démarrage de l'exploit.",
-      "version": "v0.1.7-abc3b82",
+      "version": "v0.1.8-eb06156",
       "category": "PS5 HEN Loader",
-      "checksum": "cc6a464ceaa23472cc35d557efe60a5fc3f8ebd46cf1a84790c04a2be9c5bee1"
+      "checksum": "6396e3d4fd18c25dc2172b3550e6ff3dcd625f800b95295bf0b827a09c7069a1"
     },
     {
       "name": "Pldmgr",
@@ -57,12 +57,12 @@
     },
     {
       "name": "Onionhen",
-      "filename": "onionHEN_vnightly-2026-12-07.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/onionHEN/nightly-2026-12-07/onionHEN_vnightly-2026-12-07.elf",
+      "filename": "onionHEN_v1.0.0-beta3.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/onionHEN/v1.0.0-beta3/onionHEN_v1.0.0-beta3.elf",
       "description": "An all-in-one HEN and Toolbox for PlayStation 5.",
-      "version": "nightly-2026-12-07",
+      "version": "v1.0.0-beta3",
       "category": "PS5 HEN Loader",
-      "checksum": "b0899f5979ee4dc3c59d84cd04c2bf5d71b7ef2f341963ad3451a41b850630d4"
+      "checksum": "a9c75ee700950cfc1ed29639b7a6200ae9b2c0c43e20c832f8f594c7e3b1f6d8"
     },
     {
       "name": "Etahen 2.6B",
