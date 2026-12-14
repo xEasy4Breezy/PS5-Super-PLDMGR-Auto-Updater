@@ -265,9 +265,9 @@
       <description>Easy remote server component. Port: 8080 - Checksum: 0563ed163a921dd9d2fe8bb5e12ab60c28f9175cc1cb2f718a389213cecca807</description>
     </item>
     <item>
-      <title>Ps5Upload (v13.1.36)</title>
-      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/ps5upload/v13.1.36/ps5upload_v13.1.36.elf</link>
-      <description>PS5 Upload server / tool. Port: 9025 - Checksum: 622718cc2590118669c4d5cf73b2e352eab6b80ad20211f53519f78bfd2ecee3</description>
+      <title>Ps5Upload (v13.1.38)</title>
+      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/ps5upload/v13.1.38/ps5upload_v13.1.38.elf</link>
+      <description>PS5 Upload server / tool. Port: 9025 - Checksum: 5db9d90a1a1e9fdcd681dc5aee755ccd72cca87ca2e36a8818b7727f078b0720</description>
     </item>
     <item>
       <title>Airpsx (0.19)</title>
@@ -435,9 +435,9 @@
       <description>PIZZA HEN is an experimental all-in-one PS5 homebrew environment. - Checksum: 8535d399612d61c50a528b2ae416f2fc3ccfb7480296df99c17302583fb3e345</description>
     </item>
     <item>
-      <title>Onionhen (v1.0.0-beta7)</title>
-      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/onionHEN/v1.0.0-beta7/onionHEN_v1.0.0-beta7.elf</link>
-      <description>An all-in-one HEN and Toolbox for PlayStation 5. - Checksum: 7a3dcbaef129e78a1bac3a5b7044ba8ff1fcb03a1e762a00ef32ab5a638e993b</description>
+      <title>Onionhen (v1.0.0-beta8)</title>
+      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/onionHEN/v1.0.0-beta8/onionHEN_v1.0.0-beta8.elf</link>
+      <description>An all-in-one HEN and Toolbox for PlayStation 5. - Checksum: 599f722ddceb07c9d7f926d9676f3bbddb8846c17adf51969d36e97f2cce8705</description>
     </item>
     <item>
       <title>Etahen 2.6B (Source-Fixe)</title>
