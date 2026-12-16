@@ -55,8 +55,8 @@
       <description>Daemon pour le jailbreak de Lapy - Checksum: e8230ac4597b8f0388e75d7515ad1a2e251c4589cc3b8d56a483ffae73627eed</description>
     </item>
     <item>
-      <title>PS5 Web File Manager (v1.16)</title>
-      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_file_explorer/ps5-web-file-manager/v1.16/ps5-web-file-manager_v1.16.elf</link>
+      <title>PS5 Web File Manager (v1.17)</title>
+      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_file_explorer/ps5-web-file-manager/v1.17/ps5-web-file-manager_v1.17.elf</link>
       <description>PS5 Web File Manager http://your-ps5-ip:8888. - Checksum: 61d75c566a6dfa9e61f1bcbc3992a5ea19d00e52f2477772d46612e85b44573d</description>
     </item>
     <item>
@@ -418,6 +418,11 @@
       <title>Pldmgr (v0.6.6)</title>
       <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/PS5_Payload_Manager/v0.6.6/pldmgr_v0.6.6.elf</link>
       <description>Interface d'administration et de gestion réseau pour envoyer, activer et ordonner vos fichiers ELF/BIN sur la console. - Checksum: 43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43</description>
+    </item>
+    <item>
+      <title>Elf Arsenal (v1.6.23)</title>
+      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/ELF_Arsenal/v1.6.23/ELF_Arsenal_v1.6.23.elf</link>
+      <description>Boîte à outils regroupant une collection complète de payloads utilitaires pour les consoles jailbreakées. - Checksum: 20cdb0979ce627aff8e684a4506e18390a72492d5e3aa15ecef0bfe1bca08bb5</description>
     </item>
     <item>
       <title>Kura (v1.0.0)</title>
