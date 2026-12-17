@@ -29,15 +29,6 @@
       "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43"
     },
     {
-      "name": "Elf Arsenal",
-      "filename": "ELF_Arsenal_v1.6.23.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/ELF_Arsenal/v1.6.23/ELF_Arsenal_v1.6.23.elf",
-      "description": "Boîte à outils regroupant une collection complète de payloads utilitaires pour les consoles jailbreakées.",
-      "version": "v1.6.23",
-      "category": "PS5 HEN Loader",
-      "checksum": "20cdb0979ce627aff8e684a4506e18390a72492d5e3aa15ecef0bfe1bca08bb5"
-    },
-    {
       "name": "Kura",
       "filename": "Kura_v1.0.0.elf",
       "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/Kura/v1.0.0/Kura_v1.0.0.elf",
@@ -57,12 +48,12 @@
     },
     {
       "name": "Onionhen",
-      "filename": "onionHEN_v1.0.0-beta8.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/onionHEN/v1.0.0-beta8/onionHEN_v1.0.0-beta8.elf",
+      "filename": "onionHEN_v1.0.0-beta9.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/onionHEN/v1.0.0-beta9/onionHEN_v1.0.0-beta9.elf",
       "description": "An all-in-one HEN and Toolbox for PlayStation 5.",
-      "version": "v1.0.0-beta8",
+      "version": "v1.0.0-beta9",
       "category": "PS5 HEN Loader",
-      "checksum": "599f722ddceb07c9d7f926d9676f3bbddb8846c17adf51969d36e97f2cce8705"
+      "checksum": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515"
     },
     {
       "name": "Etahen 2.6B",
