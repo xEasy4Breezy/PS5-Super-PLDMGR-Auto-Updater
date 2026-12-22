@@ -66,12 +66,12 @@
     },
     {
       "name": "Ftpsrv Drakmor",
-      "filename": "ftpsrv_drakmor_v1.16-ng-stable.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/ftpsrv_drakmor/1.16-ng-stable/ftpsrv_drakmor_v1.16-ng-stable.elf",
+      "filename": "ftpsrv_drakmor_v1.16.1-ng.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/ftpsrv_drakmor/1.16.1-ng/ftpsrv_drakmor_v1.16.1-ng.elf",
       "description": "Drakmor's variant of the FTP server. Port: 21",
-      "version": "1.16-ng-stable",
+      "version": "1.16.1-ng",
       "category": "PS5 Server",
-      "checksum": "6f13d230916f5278d0a348f767531e1a7ad9a81b410bbb27160d294615bf4b14"
+      "checksum": "9dd1a6340251fe49e2a47318a754041a6ebc0d395431204848983e5060865df6"
     },
     {
       "name": "PS5 Ezremote Server",

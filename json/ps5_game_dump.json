@@ -39,12 +39,12 @@
     },
     {
       "name": "Shadowmountplus",
-      "filename": "ShadowMountPlus_v1.7beta12.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_game_dump/ShadowMountPlus/1.7beta12/ShadowMountPlus_v1.7beta12.elf",
+      "filename": "ShadowMountPlus_v1.7beta13.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_game_dump/ShadowMountPlus/1.7beta13/ShadowMountPlus_v1.7beta13.elf",
       "description": "ShadowMountPlus payload for game mounting.",
-      "version": "1.7beta12",
+      "version": "1.7beta13",
       "category": "PS5 Game Dump",
-      "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd"
+      "checksum": "726728b27aa1954e6bc1bf5a7559da0c5c7981abc890cb517c219700ceab37cb"
     },
     {
       "name": "Backpork",

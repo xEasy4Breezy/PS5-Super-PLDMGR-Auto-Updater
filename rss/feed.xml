@@ -75,9 +75,9 @@
       <description>Dump Runner tool. - Checksum: 816ff23141f100004d882e53bfae80b6c29f6b9427df56524cd1a89403c40df4</description>
     </item>
     <item>
-      <title>Shadowmountplus (1.7beta12)</title>
-      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_game_dump/ShadowMountPlus/1.7beta12/ShadowMountPlus_v1.7beta12.elf</link>
-      <description>ShadowMountPlus payload for game mounting. - Checksum: 8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd</description>
+      <title>Shadowmountplus (1.7beta13)</title>
+      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_game_dump/ShadowMountPlus/1.7beta13/ShadowMountPlus_v1.7beta13.elf</link>
+      <description>ShadowMountPlus payload for game mounting. - Checksum: 726728b27aa1954e6bc1bf5a7559da0c5c7981abc890cb517c219700ceab37cb</description>
     </item>
     <item>
       <title>Backpork (0.1)</title>
@@ -185,9 +185,9 @@
       <description>Kernel log server daemon. Port: 3232 - Checksum: e828ec144231f81547cb58bc7d2c396fa984be0c2295f31364b58017816dcceb</description>
     </item>
     <item>
-      <title>Ftpsrv Drakmor (1.16-ng-stable)</title>
-      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/ftpsrv_drakmor/1.16-ng-stable/ftpsrv_drakmor_v1.16-ng-stable.elf</link>
-      <description>Drakmor's variant of the FTP server. Port: 21 - Checksum: 6f13d230916f5278d0a348f767531e1a7ad9a81b410bbb27160d294615bf4b14</description>
+      <title>Ftpsrv Drakmor (1.16.1-ng)</title>
+      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/ftpsrv_drakmor/1.16.1-ng/ftpsrv_drakmor_v1.16.1-ng.elf</link>
+      <description>Drakmor's variant of the FTP server. Port: 21 - Checksum: 9dd1a6340251fe49e2a47318a754041a6ebc0d395431204848983e5060865df6</description>
     </item>
     <item>
       <title>PS5 Ezremote Server (1.13)</title>
@@ -207,7 +207,7 @@
     <item>
       <title>Nanodns (0.4)</title>
       <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_dns/nanoDNS/0.4/nanoDNS_v0.4.elf</link>
-      <description>Un serveur DNS ultra-léger et rapide idéal pour rediriger les requêtes de la console vers votre hôte local d'exploits. - Checksum: fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5</description>
+      <description>Un serveur DNS ultra-léger et rapide idéal pour rediriger les requêtes de la console vers votre hôte local d'exploits. - Checksum: fea649cea7546eab716b571226fb3f7038f60087cf1fca24c33aa843c4761ab1</description>
     </item>
     <item>
       <title>Chukei Dns (0.9.0)</title>
@@ -340,9 +340,9 @@
       <description>Daemon pour le jailbreak de Lapy - Checksum: e8230ac4597b8f0388e75d7515ad1a2e251c4589cc3b8d56a483ffae73627eed</description>
     </item>
     <item>
-      <title>PS5 Web File Manager (v1.17)</title>
-      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_file_explorer/ps5-web-file-manager/v1.17/ps5-web-file-manager_v1.17.elf</link>
-      <description>PS5 Web File Manager http://your-ps5-ip:8888. - Checksum: 61d75c566a6dfa9e61f1bcbc3992a5ea19d00e52f2477772d46612e85b44573d</description>
+      <title>PS5 Web File Manager (v1.18)</title>
+      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_file_explorer/ps5-web-file-manager/v1.18/ps5-web-file-manager_v1.18.elf</link>
+      <description>PS5 Web File Manager http://your-ps5-ip:8888. - Checksum: d9ed8bfba5d674cb23ccbf51ac5c68248bc4e8439093ab68c33544b31115d03e</description>
     </item>
     <item>
       <title>PS5 File Explorer (file-explorer-v0.2.1)</title>
