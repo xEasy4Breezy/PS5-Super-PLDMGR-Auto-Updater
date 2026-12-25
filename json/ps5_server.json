@@ -35,7 +35,7 @@
       "description": "FTP server background daemon. Port: 21",
       "version": "v0.23",
       "category": "PS5 Server",
-      "checksum": "93a20d6279e41af4a3d7c5d19edfa7954711a30e6dee921f7a33f3e447ef2ab9"
+      "checksum": "c8d81fdbc075f45470363a50d2e6be0be63f1ebb862efebbeb9be671d2ac6330"
     },
     {
       "name": "Websrv",
@@ -62,7 +62,7 @@
       "description": "Kernel log server daemon. Port: 3232",
       "version": "v0.9",
       "category": "PS5 Server",
-      "checksum": "7e89c33eb90d44ea4644b80c56c29084d93faf415a9d64f1397a58ac7ca752d8"
+      "checksum": "e828ec144231f81547cb58bc7d2c396fa984be0c2295f31364b58017816dcceb"
     },
     {
       "name": "Ftpsrv Drakmor",
@@ -71,7 +71,7 @@
       "description": "Drakmor's variant of the FTP server. Port: 21",
       "version": "1.16.2-ng",
       "category": "PS5 Server",
-      "checksum": "284783dbf014235c44904ed83a2900398576191ce49dc2ccdc258d802a35a673"
+      "checksum": "85ba0704b54fc4b59dd1ed838b8a31891afac5bbeaf3c12a10681889dcc5aabe"
     },
     {
       "name": "PS5 Ezremote Server",
@@ -84,12 +84,12 @@
     },
     {
       "name": "Ps5Upload",
-      "filename": "ps5upload_v14.0.2.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/ps5upload/v14.0.2/ps5upload_v14.0.2.elf",
+      "filename": "ps5upload_v14.0.3.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/ps5upload/v14.0.3/ps5upload_v14.0.3.elf",
       "description": "PS5 Upload server / tool. Port: 9025",
-      "version": "v14.0.2",
+      "version": "v14.0.3",
       "category": "PS5 Server",
-      "checksum": "4af4aea29b8d954b2c0244ba437ecb967dddf89c42184b4bae6b94ebe74a6ef2"
+      "checksum": "1f6d1dfd397e630b9cd92cd0bccad23bac290b509482651b93f513bf435871ee"
     },
     {
       "name": "Airpsx",
