@@ -3,21 +3,21 @@
   "payloads": [
     {
       "name": "Zhttp",
-      "filename": "zhttp_v1.8.0.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.8.0/zhttp_v1.8.0.elf",
+      "filename": "zhttp_v1.8.1.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.8.1/zhttp_v1.8.1.elf",
       "description": "FTP server payload for PS5. Port: 21",
-      "version": "v1.8.0",
+      "version": "v1.8.1",
       "category": "PS5 Server",
-      "checksum": "591838df244f3797540897f342cce932667cbfa76407d2cd35be5918320de1a3"
+      "checksum": "8e3dcf4aa3b18325d5f6ced2eaa2ae90f3d076406d56f201c31479648338a269"
     },
     {
       "name": "Zftpd",
-      "filename": "zftpd_v1.8.0.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.8.0/zftpd_v1.8.0.elf",
+      "filename": "zftpd_v1.8.1.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.8.1/zftpd_v1.8.1.elf",
       "description": "FTP server payload for PS5. Port: 21",
-      "version": "v1.8.0",
+      "version": "v1.8.1",
       "category": "PS5 Server",
-      "checksum": "797c5a62140e56abb2fd2ed8062a101d58cc3d4da4785eb8617093762eefdeac"
+      "checksum": "9765b248051c3a4a73f895cf651f8e71032b9ed1514ba3b1415e4b8b9b2d6418"
     },
     {
       "name": "Elfldr",
@@ -84,12 +84,12 @@
     },
     {
       "name": "Ps5Upload",
-      "filename": "ps5upload_v14.0.6.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/ps5upload/v14.0.6/ps5upload_v14.0.6.elf",
+      "filename": "ps5upload_v14.0.8.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/ps5upload/v14.0.8/ps5upload_v14.0.8.elf",
       "description": "PS5 Upload server / tool. Port: 9025",
-      "version": "v14.0.6",
+      "version": "v14.0.8",
       "category": "PS5 Server",
-      "checksum": "972e0ab14e104f0af567368d742df1a92beefc56b9f6c97e782603f1c9c94683"
+      "checksum": "352eb6e6d003a365ccead2773c7a8f71da9d47f72b91ff3a8ccbe300a7ca6a4d"
     },
     {
       "name": "Airpsx",

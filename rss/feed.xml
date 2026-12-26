@@ -150,14 +150,14 @@
       <description>Host-PSM pooP2JB. - Checksum: 3ccc45938dcc1bb6ee766195106c928049fd632993828bcf73b5368fdebfc496</description>
     </item>
     <item>
-      <title>Zhttp (v1.8.0)</title>
-      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.8.0/zhttp_v1.8.0.elf</link>
-      <description>FTP server payload for PS5. Port: 21 - Checksum: 591838df244f3797540897f342cce932667cbfa76407d2cd35be5918320de1a3</description>
+      <title>Zhttp (v1.8.1)</title>
+      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.8.1/zhttp_v1.8.1.elf</link>
+      <description>FTP server payload for PS5. Port: 21 - Checksum: 8e3dcf4aa3b18325d5f6ced2eaa2ae90f3d076406d56f201c31479648338a269</description>
     </item>
     <item>
-      <title>Zftpd (v1.8.0)</title>
-      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.8.0/zftpd_v1.8.0.elf</link>
-      <description>FTP server payload for PS5. Port: 21 - Checksum: 797c5a62140e56abb2fd2ed8062a101d58cc3d4da4785eb8617093762eefdeac</description>
+      <title>Zftpd (v1.8.1)</title>
+      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.8.1/zftpd_v1.8.1.elf</link>
+      <description>FTP server payload for PS5. Port: 21 - Checksum: 9765b248051c3a4a73f895cf651f8e71032b9ed1514ba3b1415e4b8b9b2d6418</description>
     </item>
     <item>
       <title>Elfldr (v0.28)</title>
@@ -195,9 +195,9 @@
       <description>Easy remote server component. Port: 8080 - Checksum: 0563ed163a921dd9d2fe8bb5e12ab60c28f9175cc1cb2f718a389213cecca807</description>
     </item>
     <item>
-      <title>Ps5Upload (v14.0.6)</title>
-      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/ps5upload/v14.0.6/ps5upload_v14.0.6.elf</link>
-      <description>PS5 Upload server / tool. Port: 9025 - Checksum: 972e0ab14e104f0af567368d742df1a92beefc56b9f6c97e782603f1c9c94683</description>
+      <title>Ps5Upload (v14.0.8)</title>
+      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/ps5upload/v14.0.8/ps5upload_v14.0.8.elf</link>
+      <description>PS5 Upload server / tool. Port: 9025 - Checksum: 352eb6e6d003a365ccead2773c7a8f71da9d47f72b91ff3a8ccbe300a7ca6a4d</description>
     </item>
     <item>
       <title>Airpsx (0.19)</title>
@@ -363,11 +363,6 @@
       <title>Pldmgr (v0.6.6)</title>
       <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/PS5_Payload_Manager/v0.6.6/pldmgr_v0.6.6.elf</link>
       <description>Interface d'administration et de gestion réseau pour envoyer, activer et ordonner vos fichiers ELF/BIN sur la console. - Checksum: 43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43</description>
-    </item>
-    <item>
-      <title>Elf Arsenal (v1.6.23)</title>
-      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/ELF_Arsenal/v1.6.23/ELF_Arsenal_v1.6.23.elf</link>
-      <description>Boîte à outils regroupant une collection complète de payloads utilitaires pour les consoles jailbreakées. - Checksum: 20cdb0979ce627aff8e684a4506e18390a72492d5e3aa15ecef0bfe1bca08bb5</description>
     </item>
     <item>
       <title>Kura (v1.0.0)</title>
