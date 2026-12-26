@@ -20,31 +20,13 @@
       "checksum": "94d43a8db7ec9df6e18f0a0da25aac0f60e1a0b14d35bfff261f6f5cdeabdba1"
     },
     {
-      "name": "Poords4 Stop",
-      "filename": "PoorDS4-stop_v0.3.1-beta.2.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_utility/PoorDS4/v0.3.1-beta.2/PoorDS4-stop_v0.3.1-beta.2.elf",
-      "description": "PoorDS4 lets a wireless DualShock 4 paired with a jailbroken PS5.",
-      "version": "v0.3.1-beta.2",
-      "category": "PS5 Utility",
-      "checksum": "dae47fcccedc9498b6080c4cb1d5960f4e7a972a0da1caa848cb98433372ec08"
-    },
-    {
-      "name": "Poords4 Status",
-      "filename": "PoorDS4-status_v0.3.1-beta.2.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_utility/PoorDS4/v0.3.1-beta.2/PoorDS4-status_v0.3.1-beta.2.elf",
-      "description": "PoorDS4 lets a wireless DualShock 4 paired with a jailbroken PS5.",
-      "version": "v0.3.1-beta.2",
-      "category": "PS5 Utility",
-      "checksum": "1231a5bb9f61bbe745677c0264e621bea5ee4a0b210892513dbd6e6ef0b73172"
-    },
-    {
       "name": "Poords4",
-      "filename": "PoorDS4_v0.3.1-beta.2.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_utility/PoorDS4/v0.3.1-beta.2/PoorDS4_v0.3.1-beta.2.elf",
+      "filename": "PoorDS4_v0.3.1-beta.6.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_utility/PoorDS4/v0.3.1-beta.6/PoorDS4_v0.3.1-beta.6.elf",
       "description": "PoorDS4 lets a wireless DualShock 4 paired with a jailbroken PS5.",
-      "version": "v0.3.1-beta.2",
+      "version": "v0.3.1-beta.6",
       "category": "PS5 Utility",
-      "checksum": "16d928f99d5912fa50c22a944a49f882da084fae09299297b30892001b903ed6"
+      "checksum": "56ea9425c8c23f1a5f72b6b93522150c755b50bb899e73f7cc85e3c4d65026c0"
     },
     {
       "name": "Ps Game State Lib",
