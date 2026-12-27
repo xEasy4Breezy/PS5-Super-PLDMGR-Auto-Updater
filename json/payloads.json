@@ -263,22 +263,22 @@
       "checksum": "3ccc45938dcc1bb6ee766195106c928049fd632993828bcf73b5368fdebfc496"
     },
     {
-      "name": "Zhttp",
-      "filename": "zhttp_v1.9.0-beta.2.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.9.0-beta.2/zhttp_v1.9.0-beta.2.elf",
+      "name": "Zftpd",
+      "filename": "zftpd_v1.9.0-beta.3.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.9.0-beta.3/zftpd_v1.9.0-beta.3.elf",
       "description": "FTP server payload for PS5. Port: 21",
-      "version": "v1.9.0-beta.2",
+      "version": "v1.9.0-beta.3",
       "category": "PS5 Server",
-      "checksum": "f8dc639245e8decf95f3e2f625f608a6e0d67f6451bd6361c06a43545025eb41"
+      "checksum": "25c8cb88a16fe342f1ed7f10c79d568aa18dcac533e0837d0f5f464de29d11b0"
     },
     {
-      "name": "Zftpd",
-      "filename": "zftpd_v1.9.0-beta.2.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.9.0-beta.2/zftpd_v1.9.0-beta.2.elf",
+      "name": "Zhttp",
+      "filename": "zhttp_v1.9.0-beta.3.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.9.0-beta.3/zhttp_v1.9.0-beta.3.elf",
       "description": "FTP server payload for PS5. Port: 21",
-      "version": "v1.9.0-beta.2",
+      "version": "v1.9.0-beta.3",
       "category": "PS5 Server",
-      "checksum": "15d83a5bfad3c1cf54b8cbcf6a22da2c6ddeeb2f2b6a672c720f8cf15243a575"
+      "checksum": "a643b1685b077454316ca9bd586165ad22c5635f47d898d4d01ff4431f916b04"
     },
     {
       "name": "Elfldr",
@@ -345,12 +345,12 @@
     },
     {
       "name": "Ps5Upload",
-      "filename": "ps5upload_v14.0.10.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/ps5upload/v14.0.10/ps5upload_v14.0.10.elf",
+      "filename": "ps5upload_v14.0.12.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/ps5upload/v14.0.12/ps5upload_v14.0.12.elf",
       "description": "PS5 Upload server / tool. Port: 9025",
-      "version": "v14.0.10",
+      "version": "v14.0.12",
       "category": "PS5 Server",
-      "checksum": "9d3048c8c164bdda3e18fc3e1d776f8ed5da17512f422fa9e91d1ab6f71ec08b"
+      "checksum": "34c3b4b24d40cd1c860e084beec76d2823a8bd8798f58f95ce3eeb631661931b"
     },
     {
       "name": "Airpsx",
@@ -381,12 +381,12 @@
     },
     {
       "name": "Ps5Debug Ng",
-      "filename": "ps5debug-NG_v1.3.4.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_sdk_debug/ps5debug-NG/1.3.4/ps5debug-NG_v1.3.4.elf",
+      "filename": "ps5debug-NG_v1.3.5.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_sdk_debug/ps5debug-NG/1.3.5/ps5debug-NG_v1.3.5.elf",
       "description": "Next generation debugger payload for PS5.",
-      "version": "1.3.4",
+      "version": "1.3.5",
       "category": "PS5 Sdk Debug",
-      "checksum": "befc55b6209ebb3b51b820fe251a6ac6f7fb60f93ec20b3bda9c63a2b37cdc9d"
+      "checksum": "a71392faca9a02439973f82daac72180f22a1bae1054b6f3d8dae81af22bddf1"
     },
     {
       "name": "PS5 Fw Spoof",
@@ -732,12 +732,12 @@
     },
     {
       "name": "Poords4",
-      "filename": "PoorDS4_v0.3.1-beta.6.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_utility/PoorDS4/v0.3.1-beta.6/PoorDS4_v0.3.1-beta.6.elf",
+      "filename": "PoorDS4_v0.3.1-beta.7.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_utility/PoorDS4/v0.3.1-beta.7/PoorDS4_v0.3.1-beta.7.elf",
       "description": "PoorDS4 lets a wireless DualShock 4 paired with a jailbroken PS5.",
-      "version": "v0.3.1-beta.6",
+      "version": "v0.3.1-beta.7",
       "category": "PS5 Utility",
-      "checksum": "56ea9425c8c23f1a5f72b6b93522150c755b50bb899e73f7cc85e3c4d65026c0"
+      "checksum": "641d805a52bc90a708908b2ea5ce687b278ed806df2bf510da1ed6d93257b38a"
     },
     {
       "name": "Ps Game State Lib",

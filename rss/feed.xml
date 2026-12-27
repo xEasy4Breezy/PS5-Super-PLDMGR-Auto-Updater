@@ -150,14 +150,14 @@
       <description>Host-PSM pooP2JB. - Checksum: 3ccc45938dcc1bb6ee766195106c928049fd632993828bcf73b5368fdebfc496</description>
     </item>
     <item>
-      <title>Zhttp (v1.9.0-beta.2)</title>
-      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.9.0-beta.2/zhttp_v1.9.0-beta.2.elf</link>
-      <description>FTP server payload for PS5. Port: 21 - Checksum: f8dc639245e8decf95f3e2f625f608a6e0d67f6451bd6361c06a43545025eb41</description>
+      <title>Zftpd (v1.9.0-beta.3)</title>
+      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.9.0-beta.3/zftpd_v1.9.0-beta.3.elf</link>
+      <description>FTP server payload for PS5. Port: 21 - Checksum: 25c8cb88a16fe342f1ed7f10c79d568aa18dcac533e0837d0f5f464de29d11b0</description>
     </item>
     <item>
-      <title>Zftpd (v1.9.0-beta.2)</title>
-      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.9.0-beta.2/zftpd_v1.9.0-beta.2.elf</link>
-      <description>FTP server payload for PS5. Port: 21 - Checksum: 15d83a5bfad3c1cf54b8cbcf6a22da2c6ddeeb2f2b6a672c720f8cf15243a575</description>
+      <title>Zhttp (v1.9.0-beta.3)</title>
+      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.9.0-beta.3/zhttp_v1.9.0-beta.3.elf</link>
+      <description>FTP server payload for PS5. Port: 21 - Checksum: a643b1685b077454316ca9bd586165ad22c5635f47d898d4d01ff4431f916b04</description>
     </item>
     <item>
       <title>Elfldr (v0.28)</title>
@@ -195,9 +195,9 @@
       <description>Easy remote server component. Port: 8080 - Checksum: 0563ed163a921dd9d2fe8bb5e12ab60c28f9175cc1cb2f718a389213cecca807</description>
     </item>
     <item>
-      <title>Ps5Upload (v14.0.10)</title>
-      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/ps5upload/v14.0.10/ps5upload_v14.0.10.elf</link>
-      <description>PS5 Upload server / tool. Port: 9025 - Checksum: 9d3048c8c164bdda3e18fc3e1d776f8ed5da17512f422fa9e91d1ab6f71ec08b</description>
+      <title>Ps5Upload (v14.0.12)</title>
+      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/ps5upload/v14.0.12/ps5upload_v14.0.12.elf</link>
+      <description>PS5 Upload server / tool. Port: 9025 - Checksum: 34c3b4b24d40cd1c860e084beec76d2823a8bd8798f58f95ce3eeb631661931b</description>
     </item>
     <item>
       <title>Airpsx (0.19)</title>
@@ -215,9 +215,9 @@
       <description>Serveur DNS de redirection d'envergure conçu spécifiquement pour bloquer les mises à jour de Sony et rediriger le guide de l'utilisateur. - Checksum: d69081b4a68adcab517c699d8535b17830af41de635d891de4c516b43015610f</description>
     </item>
     <item>
-      <title>Ps5Debug Ng (1.3.4)</title>
-      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_sdk_debug/ps5debug-NG/1.3.4/ps5debug-NG_v1.3.4.elf</link>
-      <description>Next generation debugger payload for PS5. - Checksum: befc55b6209ebb3b51b820fe251a6ac6f7fb60f93ec20b3bda9c63a2b37cdc9d</description>
+      <title>Ps5Debug Ng (1.3.5)</title>
+      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_sdk_debug/ps5debug-NG/1.3.5/ps5debug-NG_v1.3.5.elf</link>
+      <description>Next generation debugger payload for PS5. - Checksum: a71392faca9a02439973f82daac72180f22a1bae1054b6f3d8dae81af22bddf1</description>
     </item>
     <item>
       <title>PS5 Fw Spoof (26616621599)</title>
@@ -410,9 +410,9 @@
       <description>Ghostpad controller input utility. - Checksum: 94d43a8db7ec9df6e18f0a0da25aac0f60e1a0b14d35bfff261f6f5cdeabdba1</description>
     </item>
     <item>
-      <title>Poords4 (v0.3.1-beta.6)</title>
-      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_utility/PoorDS4/v0.3.1-beta.6/PoorDS4_v0.3.1-beta.6.elf</link>
-      <description>PoorDS4 lets a wireless DualShock 4 paired with a jailbroken PS5. - Checksum: 56ea9425c8c23f1a5f72b6b93522150c755b50bb899e73f7cc85e3c4d65026c0</description>
+      <title>Poords4 (v0.3.1-beta.7)</title>
+      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_utility/PoorDS4/v0.3.1-beta.7/PoorDS4_v0.3.1-beta.7.elf</link>
+      <description>PoorDS4 lets a wireless DualShock 4 paired with a jailbroken PS5. - Checksum: 641d805a52bc90a708908b2ea5ce687b278ed806df2bf510da1ed6d93257b38a</description>
     </item>
     <item>
       <title>Ps Game State Lib (v0.1)</title>
