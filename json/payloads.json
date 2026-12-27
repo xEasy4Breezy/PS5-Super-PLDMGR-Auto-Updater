@@ -102,12 +102,12 @@
     },
     {
       "name": "Cheatrunner",
-      "filename": "CheatRunner_v0.18.1.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/PS5_Cheat/CheatRunner/v0.18.1/CheatRunner_v0.18.1.elf",
+      "filename": "CheatRunner_v0.18.2.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/PS5_Cheat/CheatRunner/v0.18.2/CheatRunner_v0.18.2.elf",
       "description": "CheatRunner.",
-      "version": "v0.18.1",
+      "version": "v0.18.2",
       "category": "PS5 Cheat",
-      "checksum": "80535260027983f09fc9d131e11e13591de61ef5eeea458825598263862d2ce8"
+      "checksum": "48876a10625637390b1a6cdb0849b97a67c363de1bb2de798b16b82f830c30f3"
     },
     {
       "name": "Kylin Core Community Lite V131 Global Release",
@@ -144,6 +144,15 @@
       "version": "v0.6.6",
       "category": "PS5 HEN Loader",
       "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43"
+    },
+    {
+      "name": "Elf Arsenal",
+      "filename": "ELF_Arsenal_v1.6.23.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/ELF_Arsenal/v1.6.23/ELF_Arsenal_v1.6.23.elf",
+      "description": "Boîte à outils regroupant une collection complète de payloads utilitaires pour les consoles jailbreakées.",
+      "version": "v1.6.23",
+      "category": "PS5 HEN Loader",
+      "checksum": "20cdb0979ce627aff8e684a4506e18390a72492d5e3aa15ecef0bfe1bca08bb5"
     },
     {
       "name": "Kura",
@@ -183,12 +192,12 @@
     },
     {
       "name": "Prosperomgr",
-      "filename": "ProsperoMgr_v1.2.1.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/ProsperoMgr/v1.2.1/ProsperoMgr_v1.2.1.elf",
+      "filename": "ProsperoMgr_v1.2.2.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/ProsperoMgr/v1.2.2/ProsperoMgr_v1.2.2.elf",
       "description": "A Web-Based All-In-One homebrew manager for your PlayStation 5",
-      "version": "v1.2.1",
+      "version": "v1.2.2",
       "category": "PS5 HEN Loader",
-      "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b"
+      "checksum": "642e132dbd4323a259a42278d32fd4f6ff8d3d74058b339ac689b5df998fb1b1"
     },
     {
       "name": "Elf Launcher",
@@ -389,22 +398,22 @@
       "checksum": "e8c8e57bbda31b5d16d131797aac6f83b555cae8d439b1f475c952f3d9554eff"
     },
     {
-      "name": "Zhttp",
-      "filename": "zhttp_v1.9.0-beta.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.9.0-beta/zhttp_v1.9.0-beta.elf",
+      "name": "Zftpd",
+      "filename": "zftpd_v1.9.0-beta.2.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.9.0-beta.2/zftpd_v1.9.0-beta.2.elf",
       "description": "FTP server payload for PS5. Port: 21",
-      "version": "v1.9.0-beta",
+      "version": "v1.9.0-beta.2",
       "category": "PS5 Server",
-      "checksum": "902f46a9593dcd3ed3b2531ef192dc03b1d2aef8d810b68f424ba43104742382"
+      "checksum": "15d83a5bfad3c1cf54b8cbcf6a22da2c6ddeeb2f2b6a672c720f8cf15243a575"
     },
     {
-      "name": "Zftpd",
-      "filename": "zftpd_v1.9.0-beta.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.9.0-beta/zftpd_v1.9.0-beta.elf",
+      "name": "Zhttp",
+      "filename": "zhttp_v1.9.0-beta.2.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.9.0-beta.2/zhttp_v1.9.0-beta.2.elf",
       "description": "FTP server payload for PS5. Port: 21",
-      "version": "v1.9.0-beta",
+      "version": "v1.9.0-beta.2",
       "category": "PS5 Server",
-      "checksum": "66ef0c05698533e80e0bff4e747d616c55ae6495d5324361431f9a9b27e570d9"
+      "checksum": "f8dc639245e8decf95f3e2f625f608a6e0d67f6451bd6361c06a43545025eb41"
     },
     {
       "name": "Elfldr",

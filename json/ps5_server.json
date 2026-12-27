@@ -2,22 +2,22 @@
   "name": "PS5 Server",
   "payloads": [
     {
-      "name": "Zhttp",
-      "filename": "zhttp_v1.9.0-beta.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.9.0-beta/zhttp_v1.9.0-beta.elf",
+      "name": "Zftpd",
+      "filename": "zftpd_v1.9.0-beta.2.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.9.0-beta.2/zftpd_v1.9.0-beta.2.elf",
       "description": "FTP server payload for PS5. Port: 21",
-      "version": "v1.9.0-beta",
+      "version": "v1.9.0-beta.2",
       "category": "PS5 Server",
-      "checksum": "902f46a9593dcd3ed3b2531ef192dc03b1d2aef8d810b68f424ba43104742382"
+      "checksum": "15d83a5bfad3c1cf54b8cbcf6a22da2c6ddeeb2f2b6a672c720f8cf15243a575"
     },
     {
-      "name": "Zftpd",
-      "filename": "zftpd_v1.9.0-beta.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.9.0-beta/zftpd_v1.9.0-beta.elf",
+      "name": "Zhttp",
+      "filename": "zhttp_v1.9.0-beta.2.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.9.0-beta.2/zhttp_v1.9.0-beta.2.elf",
       "description": "FTP server payload for PS5. Port: 21",
-      "version": "v1.9.0-beta",
+      "version": "v1.9.0-beta.2",
       "category": "PS5 Server",
-      "checksum": "66ef0c05698533e80e0bff4e747d616c55ae6495d5324361431f9a9b27e570d9"
+      "checksum": "f8dc639245e8decf95f3e2f625f608a6e0d67f6451bd6361c06a43545025eb41"
     },
     {
       "name": "Elfldr",
