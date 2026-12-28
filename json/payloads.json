@@ -345,12 +345,12 @@
     },
     {
       "name": "Ps5Upload",
-      "filename": "ps5upload_v14.0.12.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/ps5upload/v14.0.12/ps5upload_v14.0.12.elf",
+      "filename": "ps5upload_v14.0.13.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/ps5upload/v14.0.13/ps5upload_v14.0.13.elf",
       "description": "PS5 Upload server / tool. Port: 9025",
-      "version": "v14.0.12",
+      "version": "v14.0.13",
       "category": "PS5 Server",
-      "checksum": "34c3b4b24d40cd1c860e084beec76d2823a8bd8798f58f95ce3eeb631661931b"
+      "checksum": "734e4ad7fc15947116be39bf88bbf69c24166577e6532a0a02330e647219985e"
     },
     {
       "name": "Airpsx",
