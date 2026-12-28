@@ -3,21 +3,21 @@
   "payloads": [
     {
       "name": "Zftpd",
-      "filename": "zftpd_v1.9.0-beta.3.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.9.0-beta.3/zftpd_v1.9.0-beta.3.elf",
+      "filename": "zftpd_v1.9.0-beta.4.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.9.0-beta.4/zftpd_v1.9.0-beta.4.elf",
       "description": "FTP server payload for PS5. Port: 21",
-      "version": "v1.9.0-beta.3",
+      "version": "v1.9.0-beta.4",
       "category": "PS5 Server",
-      "checksum": "25c8cb88a16fe342f1ed7f10c79d568aa18dcac533e0837d0f5f464de29d11b0"
+      "checksum": "0ec76fe1c4795cc856d5f5bec41e33d65d98ee90d8e8dcdb890f17354db1b53b"
     },
     {
       "name": "Zhttp",
-      "filename": "zhttp_v1.9.0-beta.3.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.9.0-beta.3/zhttp_v1.9.0-beta.3.elf",
+      "filename": "zhttp_v1.9.0-beta.4.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.9.0-beta.4/zhttp_v1.9.0-beta.4.elf",
       "description": "FTP server payload for PS5. Port: 21",
-      "version": "v1.9.0-beta.3",
+      "version": "v1.9.0-beta.4",
       "category": "PS5 Server",
-      "checksum": "a643b1685b077454316ca9bd586165ad22c5635f47d898d4d01ff4431f916b04"
+      "checksum": "13e83261ee2b63c26dce32530f7bfd41d29575c481c859b1b48018275452bd28"
     },
     {
       "name": "Elfldr",
@@ -84,12 +84,12 @@
     },
     {
       "name": "Ps5Upload",
-      "filename": "ps5upload_v14.0.13.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/ps5upload/v14.0.13/ps5upload_v14.0.13.elf",
+      "filename": "ps5upload_v14.0.14.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/ps5upload/v14.0.14/ps5upload_v14.0.14.elf",
       "description": "PS5 Upload server / tool. Port: 9025",
-      "version": "v14.0.13",
+      "version": "v14.0.14",
       "category": "PS5 Server",
-      "checksum": "734e4ad7fc15947116be39bf88bbf69c24166577e6532a0a02330e647219985e"
+      "checksum": "2427be05dea27187101cb068672e4329243a5bdb6f74814577e0cd1ba2b13e7f"
     },
     {
       "name": "Airpsx",
