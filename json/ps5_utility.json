@@ -57,12 +57,12 @@
     },
     {
       "name": "PS5 Date Time Sync",
-      "filename": "ps5-date-time-sync_v1.0.0.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_utility/ps5-date-time-sync/v1.0.0/ps5-date-time-sync_v1.0.0.elf",
+      "filename": "ps5-date-time-sync_v1.1.0.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_utility/ps5-date-time-sync/v1.1.0/ps5-date-time-sync_v1.1.0.elf",
       "description": "A lightweight, standalone PS5 payload that restores the console's system date and time using public NTP servers.",
-      "version": "v1.0.0",
+      "version": "v1.1.0",
       "category": "PS5 Utility",
-      "checksum": "91806229803845930b2173174e1afeadf509e4c171f6396788f929558fad6849"
+      "checksum": "c6c9633615f0d6b1bdaae9195b3eefac8df5f3c7f1179117c92ac93f2c329357"
     },
     {
       "name": "Fgg Xsense",
