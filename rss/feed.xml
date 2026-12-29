@@ -125,9 +125,9 @@
       <description>You need PS5Library.pkg. - Checksum: e6a77df6fca3e23e59bd9be65c2da9fb03e793a38902c66b4208ca29287a11a1</description>
     </item>
     <item>
-      <title>Webkit Autoloader Installer (v0.9.1-pre-8736bec)</title>
-      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5-webkit-autoloader/ps5-webkit-autoloader/v0.9.1-pre-8736bec/webkit-autoloader-installer_v0.9.1-pre-8736bec.elf</link>
-      <description>Installs WebKit Autoloader on homescreen for firmwares 9.00-12.00. - Checksum: dc918bc9b14ea11aa04533216d40f81f710b4714aee0bf0fec5540059fbec378</description>
+      <title>Webkit Autoloader Installer (v0.9.1)</title>
+      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5-webkit-autoloader/ps5-webkit-autoloader/v0.9.1/webkit-autoloader-installer_v0.9.1.elf</link>
+      <description>Installs WebKit Autoloader on homescreen for firmwares 9.00-12.00. - Checksum: ef36d77f5bc83fca3a580326c6cef74820b96321578d7d344ec246f858271904</description>
     </item>
     <item>
       <title>Host Psm Poop2Jb V1.2.0 Instala Onionhen (v1.2.0)</title>
@@ -150,14 +150,14 @@
       <description>Host-PSM pooP2JB. - Checksum: 3ccc45938dcc1bb6ee766195106c928049fd632993828bcf73b5368fdebfc496</description>
     </item>
     <item>
-      <title>Zftpd (v1.9.0-beta.4)</title>
-      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.9.0-beta.4/zftpd_v1.9.0-beta.4.elf</link>
-      <description>FTP server payload for PS5. Port: 21 - Checksum: 0ec76fe1c4795cc856d5f5bec41e33d65d98ee90d8e8dcdb890f17354db1b53b</description>
+      <title>Zhttp (v1.9.0-beta.5)</title>
+      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.9.0-beta.5/zhttp_v1.9.0-beta.5.elf</link>
+      <description>FTP server payload for PS5. Port: 21 - Checksum: ba6a686942ec1826a87102eccb9f06adc22971b7e6a118b0bc5b6d5f3d838421</description>
     </item>
     <item>
-      <title>Zhttp (v1.9.0-beta.4)</title>
-      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.9.0-beta.4/zhttp_v1.9.0-beta.4.elf</link>
-      <description>FTP server payload for PS5. Port: 21 - Checksum: 13e83261ee2b63c26dce32530f7bfd41d29575c481c859b1b48018275452bd28</description>
+      <title>Zftpd (v1.9.0-beta.5)</title>
+      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.9.0-beta.5/zftpd_v1.9.0-beta.5.elf</link>
+      <description>FTP server payload for PS5. Port: 21 - Checksum: f2569bfc6635b5a3ba64509f715a298ed842245deff1d299fbdb43bc5116ea47</description>
     </item>
     <item>
       <title>Elfldr (v0.28)</title>
@@ -300,14 +300,9 @@
       <description>PS5 payload for collecting hardware and runtime telemetry. - Checksum: ad5014112dec619779619d0ea01a984b3c8267fed682eca5687f34c9eade51cb</description>
     </item>
     <item>
-      <title>Pkg Manager (v1.5.1)</title>
-      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_pkg_tool/ps5-pkg-manager/v1.5.1/pkg-manager_v1.5.1.elf</link>
-      <description>A clean and intuitive package manager for PlayStation 5 - Checksum: 82e3548edcc41419b644482cccaef65689334fc0315dc20247f48b90bf182dca</description>
-    </item>
-    <item>
-      <title>Pkg Receiver (v1.2.9)</title>
-      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_pkg_tool/pkg-receiver/v1.2.9/pkg-receiver_v1.2.9.elf</link>
-      <description>A package manager for PlayStation 5 need PkgSender android app or windows app - Checksum: 6946d52c6c04a3f43d3141a505394ba8e0c6923f17fe471054e11567c9a526c7</description>
+      <title>Pkg Manager (v1.5.2)</title>
+      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_pkg_tool/ps5-pkg-manager/v1.5.2/pkg-manager_v1.5.2.elf</link>
+      <description>A clean and intuitive package manager for PlayStation 5 - Checksum: ca0917b574e5ddf9bfc9569e4bbda982486bcb143dd3a0574daa859b555e67d4</description>
     </item>
     <item>
       <title>PS5 Fan Control (v0.3)</title>
@@ -355,14 +350,14 @@
       <description>Le Homebrew Enabler (HEN) de référence pour la PS5 avec serveurs de triche, plugins et gestionnaire de mémoire intégrés. - Checksum: 4845cac45095361b8983b14d6690622183b0dcfbf6d7fda16e161aa91ff0531e</description>
     </item>
     <item>
-      <title>PS5 Unified Autoloader (v0.1.8-eb06156)</title>
-      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/PS5_Unified_Autoloader/v0.1.8-eb06156/PS5_Unified_Autoloader_v0.1.8-eb06156.elf</link>
-      <description>Chargeur universel de payloads permettant de lancer automatiquement vos outils favoris au démarrage de l'exploit. - Checksum: 6396e3d4fd18c25dc2172b3550e6ff3dcd625f800b95295bf0b827a09c7069a1</description>
+      <title>PS5 Unified Autoloader (v0.1.9-e026df9)</title>
+      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/PS5_Unified_Autoloader/v0.1.9-e026df9/PS5_Unified_Autoloader_v0.1.9-e026df9.elf</link>
+      <description>Chargeur universel de payloads permettant de lancer automatiquement vos outils favoris au démarrage de l'exploit. - Checksum: 3fccf9a57b2607950806f3c28da5e03eb91e6904e150fa49266e5ac052d4f024</description>
     </item>
     <item>
-      <title>Pldmgr (v0.6.6)</title>
-      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/PS5_Payload_Manager/v0.6.6/pldmgr_v0.6.6.elf</link>
-      <description>Interface d'administration et de gestion réseau pour envoyer, activer et ordonner vos fichiers ELF/BIN sur la console. - Checksum: 43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43</description>
+      <title>Pldmgr (v0.6.7)</title>
+      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/PS5_Payload_Manager/v0.6.7/pldmgr_v0.6.7.elf</link>
+      <description>Interface d'administration et de gestion réseau pour envoyer, activer et ordonner vos fichiers ELF/BIN sur la console. - Checksum: 08a7d721f2f266f292cbb13d64d6b1e21f671b75e8d7c87b2cb098e9ccb844fb</description>
     </item>
     <item>
       <title>Elf Arsenal (v1.6.23)</title>
