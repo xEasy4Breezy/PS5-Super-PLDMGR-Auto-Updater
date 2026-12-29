@@ -150,14 +150,14 @@
       <description>Host-PSM pooP2JB. - Checksum: 3ccc45938dcc1bb6ee766195106c928049fd632993828bcf73b5368fdebfc496</description>
     </item>
     <item>
-      <title>Zhttp (v1.9.0-beta.5)</title>
-      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.9.0-beta.5/zhttp_v1.9.0-beta.5.elf</link>
-      <description>FTP server payload for PS5. Port: 21 - Checksum: ba6a686942ec1826a87102eccb9f06adc22971b7e6a118b0bc5b6d5f3d838421</description>
+      <title>Zftpd (v1.9.0-beta.6)</title>
+      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.9.0-beta.6/zftpd_v1.9.0-beta.6.elf</link>
+      <description>FTP server payload for PS5. Port: 21 - Checksum: de8f9de8d10a96b871629591cd34f33d97517d7d2dce6606a094edb0d8b8dfa0</description>
     </item>
     <item>
-      <title>Zftpd (v1.9.0-beta.5)</title>
-      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.9.0-beta.5/zftpd_v1.9.0-beta.5.elf</link>
-      <description>FTP server payload for PS5. Port: 21 - Checksum: f2569bfc6635b5a3ba64509f715a298ed842245deff1d299fbdb43bc5116ea47</description>
+      <title>Zhttp (v1.9.0-beta.6)</title>
+      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.9.0-beta.6/zhttp_v1.9.0-beta.6.elf</link>
+      <description>FTP server payload for PS5. Port: 21 - Checksum: edc354ebb7f567212380bda25a68b4d79f6c6acd7cd60c8a4d097c4ab1277c4c</description>
     </item>
     <item>
       <title>Elfldr (v0.28)</title>
@@ -195,9 +195,9 @@
       <description>Easy remote server component. Port: 8080 - Checksum: 0563ed163a921dd9d2fe8bb5e12ab60c28f9175cc1cb2f718a389213cecca807</description>
     </item>
     <item>
-      <title>Ps5Upload (v14.0.14)</title>
-      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/ps5upload/v14.0.14/ps5upload_v14.0.14.elf</link>
-      <description>PS5 Upload server / tool. Port: 9025 - Checksum: 2427be05dea27187101cb068672e4329243a5bdb6f74814577e0cd1ba2b13e7f</description>
+      <title>Ps5Upload (v14.0.15)</title>
+      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/ps5upload/v14.0.15/ps5upload_v14.0.15.elf</link>
+      <description>PS5 Upload server / tool. Port: 9025 - Checksum: 2a550b9f2e798525a274ae69b7d5d6712d7688ff3fa2bcf2d84b14b83502ad0f</description>
     </item>
     <item>
       <title>Airpsx (0.19)</title>
@@ -360,11 +360,6 @@
       <description>Interface d'administration et de gestion réseau pour envoyer, activer et ordonner vos fichiers ELF/BIN sur la console. - Checksum: 08a7d721f2f266f292cbb13d64d6b1e21f671b75e8d7c87b2cb098e9ccb844fb</description>
     </item>
     <item>
-      <title>Elf Arsenal (v1.6.23)</title>
-      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/ELF_Arsenal/v1.6.23/ELF_Arsenal_v1.6.23.elf</link>
-      <description>Boîte à outils regroupant une collection complète de payloads utilitaires pour les consoles jailbreakées. - Checksum: 20cdb0979ce627aff8e684a4506e18390a72492d5e3aa15ecef0bfe1bca08bb5</description>
-    </item>
-    <item>
       <title>Kura (v1.0.0)</title>
       <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/Kura/v1.0.0/Kura_v1.0.0.elf</link>
       <description>Un loader de payloads moderne et épuré conçu pour optimiser l'injection de code sur PS5. - Checksum: 193a22edf446d095aed5d4a9f427fedef5de32b47379a35e6abd96d6e3519a07</description>
@@ -375,9 +370,9 @@
       <description>PIZZA HEN is an experimental all-in-one PS5 homebrew environment. - Checksum: 8535d399612d61c50a528b2ae416f2fc3ccfb7480296df99c17302583fb3e345</description>
     </item>
     <item>
-      <title>Onionhen (v1.0.0-beta10)</title>
-      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/onionHEN/v1.0.0-beta10/onionHEN_v1.0.0-beta10.elf</link>
-      <description>An all-in-one HEN and Toolbox for PlayStation 5. - Checksum: 5da49a32c9b555e075834224e10ef788bf6b8fb0978ddb7dac501795b2b0f44b</description>
+      <title>Onionhen (v1.1.0)</title>
+      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/onionHEN/v1.1.0/onionHEN_v1.1.0.elf</link>
+      <description>An all-in-one HEN and Toolbox for PlayStation 5. - Checksum: a88f144b6b4b9c034ed54589be2193dcfa05c913f7391f5071ed78d5b5c36b67</description>
     </item>
     <item>
       <title>Etahen 2.6B (Source-Fixe)</title>
