@@ -195,9 +195,9 @@
       <description>Easy remote server component. Port: 8080 - Checksum: 0563ed163a921dd9d2fe8bb5e12ab60c28f9175cc1cb2f718a389213cecca807</description>
     </item>
     <item>
-      <title>Ps5Upload (v14.0.19)</title>
-      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/ps5upload/v14.0.19/ps5upload_v14.0.19.elf</link>
-      <description>PS5 Upload server / tool. Port: 9025 - Checksum: 154a8affe006526d4b8ecfbfee31b4ab8e5030c3c8257ba7a1cf07b70de99fd7</description>
+      <title>Ps5Upload (v14.0.20)</title>
+      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/ps5upload/v14.0.20/ps5upload_v14.0.20.elf</link>
+      <description>PS5 Upload server / tool. Port: 9025 - Checksum: d9efdabdc67588c9b36e39859689a1963049617b3e25e66e797c536fe7b75b71</description>
     </item>
     <item>
       <title>Airpsx (0.19)</title>
@@ -335,8 +335,8 @@
       <description>Daemon pour le jailbreak de Lapy - Checksum: e8230ac4597b8f0388e75d7515ad1a2e251c4589cc3b8d56a483ffae73627eed</description>
     </item>
     <item>
-      <title>PS5 Web File Manager (v1.18)</title>
-      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_file_explorer/ps5-web-file-manager/v1.18/ps5-web-file-manager_v1.18.elf</link>
+      <title>PS5 Web File Manager (v1.19)</title>
+      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_file_explorer/ps5-web-file-manager/v1.19/ps5-web-file-manager_v1.19.elf</link>
       <description>PS5 Web File Manager http://your-ps5-ip:8888. - Checksum: d9ed8bfba5d674cb23ccbf51ac5c68248bc4e8439093ab68c33544b31115d03e</description>
     </item>
     <item>
@@ -358,11 +358,6 @@
       <title>Pldmgr (v0.6.7)</title>
       <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/PS5_Payload_Manager/v0.6.7/pldmgr_v0.6.7.elf</link>
       <description>Interface d'administration et de gestion réseau pour envoyer, activer et ordonner vos fichiers ELF/BIN sur la console. - Checksum: 08a7d721f2f266f292cbb13d64d6b1e21f671b75e8d7c87b2cb098e9ccb844fb</description>
-    </item>
-    <item>
-      <title>Elf Arsenal (v1.6.23)</title>
-      <link>https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_hen_loader/ELF_Arsenal/v1.6.23/ELF_Arsenal_v1.6.23.elf</link>
-      <description>Boîte à outils regroupant une collection complète de payloads utilitaires pour les consoles jailbreakées. - Checksum: 20cdb0979ce627aff8e684a4506e18390a72492d5e3aa15ecef0bfe1bca08bb5</description>
     </item>
     <item>
       <title>Kura (v1.0.0)</title>
