@@ -2,15 +2,6 @@
   "name": "PS5 Server",
   "payloads": [
     {
-      "name": "Zhttp",
-      "filename": "zhttp_v1.9.0.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.9.0/zhttp_v1.9.0.elf",
-      "description": "FTP server payload for PS5. Port: 21",
-      "version": "v1.9.0",
-      "category": "PS5 Server",
-      "checksum": "cbe0ad8fcfa1d3a1c62d73e27e63e35edb7fbf54a13ee38b37870f96f3ebf5b7"
-    },
-    {
       "name": "Zftpd",
       "filename": "zftpd_v1.9.0.elf",
       "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.9.0/zftpd_v1.9.0.elf",
@@ -18,6 +9,15 @@
       "version": "v1.9.0",
       "category": "PS5 Server",
       "checksum": "17a245b6ef85bfcc887c177869f556cba8c0c0fdaf78792c480b4fce81b3e686"
+    },
+    {
+      "name": "Zhttp",
+      "filename": "zhttp_v1.9.0.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/zftpd/v1.9.0/zhttp_v1.9.0.elf",
+      "description": "FTP server payload for PS5. Port: 21",
+      "version": "v1.9.0",
+      "category": "PS5 Server",
+      "checksum": "cbe0ad8fcfa1d3a1c62d73e27e63e35edb7fbf54a13ee38b37870f96f3ebf5b7"
     },
     {
       "name": "Elfldr",
@@ -35,7 +35,7 @@
       "description": "FTP server background daemon. Port: 21",
       "version": "v0.23",
       "category": "PS5 Server",
-      "checksum": "93a20d6279e41af4a3d7c5d19edfa7954711a30e6dee921f7a33f3e447ef2ab9"
+      "checksum": "50f413e2b5f35958fefec315a210fa39ee6f64bcc3f82f2c7568fd82fc889888"
     },
     {
       "name": "Websrv",
@@ -53,7 +53,7 @@
       "description": "GDB Debugger server payload. Port: 1234",
       "version": "v0.9",
       "category": "PS5 Server",
-      "checksum": "fc91ea233cdbb47acd8087b93d557d9f8a663d0f47cb75908a05a024d07e7efb"
+      "checksum": "80952d75f423768b95385f0944e5a5c2f417dcc10c22c1bb6516a923ad8894e5"
     },
     {
       "name": "Klogsrv",
@@ -62,7 +62,7 @@
       "description": "Kernel log server daemon. Port: 3232",
       "version": "v0.9",
       "category": "PS5 Server",
-      "checksum": "7e89c33eb90d44ea4644b80c56c29084d93faf415a9d64f1397a58ac7ca752d8"
+      "checksum": "e828ec144231f81547cb58bc7d2c396fa984be0c2295f31364b58017816dcceb"
     },
     {
       "name": "Ftpsrv Drakmor",
@@ -71,7 +71,7 @@
       "description": "Drakmor's variant of the FTP server. Port: 21",
       "version": "1.16.2-ng",
       "category": "PS5 Server",
-      "checksum": "284783dbf014235c44904ed83a2900398576191ce49dc2ccdc258d802a35a673"
+      "checksum": "85ba0704b54fc4b59dd1ed838b8a31891afac5bbeaf3c12a10681889dcc5aabe"
     },
     {
       "name": "PS5 Ezremote Server",
@@ -84,12 +84,12 @@
     },
     {
       "name": "Ps5Upload",
-      "filename": "ps5upload_v14.0.24.elf",
-      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/ps5upload/v14.0.24/ps5upload_v14.0.24.elf",
+      "filename": "ps5upload_v14.0.26.elf",
+      "url": "https://nexgen999.github.io/PS5-Super-PLDMGR-Auto-Updater/payloads/ps5_server/ps5upload/v14.0.26/ps5upload_v14.0.26.elf",
       "description": "PS5 Upload server / tool. Port: 9025",
-      "version": "v14.0.24",
+      "version": "v14.0.26",
       "category": "PS5 Server",
-      "checksum": "7512561d872aa02464bf680fc81a25b6ec138af1a389da47b728d4fda86a60b2"
+      "checksum": "95654582521f1f68fe9ef1c757a7dae646bc9e15a91a1b37b04900908c9d5e39"
     },
     {
       "name": "Airpsx",
